@@ -1,0 +1,10 @@
+{
+  "chat_history": [],
+  "user_preferences": {
+    "city": "Budapest",
+    "interests": [
+      "padel"
+    ],
+    "budget": "5000 HUF"
+  }
+}
